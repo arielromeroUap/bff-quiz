@@ -1,4 +1,4 @@
-const app    = require('./src/app');
+const app = require('./src/app');
 const config = require('./src/config/env');
 
 app.listen(config.port, () => {
@@ -9,6 +9,5 @@ app.listen(config.port, () => {
   console.log(`  GET http://localhost:${config.port}/health`);
   console.log(`  GET http://localhost:${config.port}/api/categories`);
   console.log(`  GET http://localhost:${config.port}/api/questions`);
-  console.log(`  GET http://localhost:${config.port}/api/questions?amount=10&category=9&difficulty=easy&type=multiple`);
 
 });
