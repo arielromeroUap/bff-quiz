@@ -1,9 +1,9 @@
 const { Router } = require('express');
 const { getQuestions} = require('../controllers/questionController');
-    
+
 const router = Router();
 
-// GET /api/categories
-router.get('/', getCategories);
+// GET /api/questions
+router.get('/', getQuestions);
 
 module.exports = router;
