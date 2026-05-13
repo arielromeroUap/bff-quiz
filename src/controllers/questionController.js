@@ -3,11 +3,13 @@ const questionService = require("../services/questionService");
 const getQuestionsByCategory_cont = async (req, res, next) => {
     try {
         const result = await questionService.getQuestionsByCategory(
-            req.params.id,
+            req.params.categoryId,
         );
-        return res
-            .status(200)
-            .json({ success: true, total: data.length, data: result });
+        res.status(200).json({
+            success: true,
+            total: result.length,
+            data: result,
+        });
     } catch (error) {
         next(error);
     }

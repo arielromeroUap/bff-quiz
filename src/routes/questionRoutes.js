@@ -3,8 +3,8 @@ const {
     getQuestionsByCategory_cont,
 } = require("../controllers/questionController");
 
-const questionRouter = Router();
+const router = Router();
 
-questionRouter.get("/category/:categoryId", getQuestionsByCategory_cont);
+router.get("/category/:categoryId", getQuestionsByCategory_cont);
 
-module.exports = { questionRouter };
+module.exports = router;
