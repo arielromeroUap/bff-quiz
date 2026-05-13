@@ -8,5 +8,11 @@ app.listen(config.port, () => {
   console.log('Endpoints disponibles:');
   console.log(`  GET http://localhost:${config.port}/health`);
   console.log(`  GET http://localhost:${config.port}/api/categories`);
+  console.log(`  GET http://localhost:${config.port}/api/questions?amount=10&category=9&difficulty=easy&type=multiple`);
+  console.log(`  GET http://localhost:${config.port}/api/questions?amount=10&category=9&difficulty=easy`);
+  console.log(`  GET http://localhost:${config.port}/api/questions?amount=10&category=9`);
+  console.log(`  GET http://localhost:${config.port}/api/questions?amount=10`);
+
+
 
 });
